@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420">
+  <!-- White background -->
+  <rect width="520" height="420" fill="white"/>
+
+  <!-- CONTINUUM text -->
+  <text
+    x="260"
+    y="100"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="72"
+    font-weight="700"
+    fill="#3B2D8F"
+    text-anchor="middle"
+    letter-spacing="4"
+  >CONTINUUM</text>
+
+  <!-- Chevron 1 (leftmost, tallest) -->
+  <polygon points="60,390 100,260 140,390 120,390 100,300 80,390" fill="#3B2D8F"/>
+
+  <!-- Chevron 2 -->
+  <polygon points="140,370 180,250 220,370 200,370 180,290 160,370" fill="#3B2D8F"/>
+
+  <!-- Chevron 3 -->
+  <polygon points="230,350 270,240 310,350 290,350 270,275 250,350" fill="#3B2D8F"/>
+
+  <!-- Chevron 4 (rightmost, shortest) -->
+  <polygon points="320,330 360,230 400,330 380,330 360,260 340,330" fill="#3B2D8F"/>
+
+  <!-- Red diagonal slash line -->
+  <line x1="50" y1="310" x2="420" y2="175" stroke="#CC1111" stroke-width="22" stroke-linecap="round"/>
+</svg>
